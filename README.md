@@ -17,6 +17,11 @@ Skill สำหรับ Gemini ช่วยทีมสื่อทำโปส
 
 หน้า **ทักษะ** → ปุ่ม ⋯ ของ `fruitful-poster` → **แชร์ทักษะ** → ใส่อีเมลทีม
 
+## ชุด Mascot และไอคอน (ไว้วางใน Canva)
+
+ดาวน์โหลด [`dist/fruitful-elements.zip`](dist/fruitful-elements.zip) เป็น PNG พื้นโปร่งใสแยกชิ้น ดูทีละรูปได้ในโฟลเดอร์ [`elements/`](elements)
+บางรูปพื้นในตัวโปร่ง ให้วางบนพื้นสว่าง
+
 ## ตัวอย่างคำสั่ง
 
 - `ใช้ fruitful-poster ทำโปสเตอร์ 4:5 ประกาศเทศนาฟื้นฟูคืนนี้`
@@ -33,5 +38,5 @@ Skill สำหรับ Gemini ช่วยทีมสื่อทำโปส
 
 ## สิทธิ์การใช้งาน
 
-โลโก้ "เกิดผล / FRUITFUL" และข้อมูลงานเป็นของผู้จัดงาน ใช้เพื่อสื่อสารงานนี้เท่านั้น
+โลโก้ "เกิดผล / FRUITFUL" mascot ไอคอน และข้อมูลงานเป็นของผู้จัดงาน ใช้เพื่อสื่อสารงานนี้เท่านั้น
 ส่วน grill-me และ wayfinder ดัดแปลงจากงานของ Matt Pocock (MIT) ดู `skill/fruitful-poster/references/LICENSE-mattpocock.txt`
